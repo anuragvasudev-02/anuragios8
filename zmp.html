@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Important You Are ❤️</title>
+    <style>
+        body, html { margin: 0; padding: 0; min-height: 100vh; font-family: 'Courier New', cursive, sans-serif; color: white; text-align: center; position: relative;
+            background-image: url('https://static.vecteezy.com/system/resources/previews/050/426/414/non_2x/cute-lovely-background-with-hearts-and-bokeh-pastel-pink-gradation-bg-with-dreamy-stars-and-glitter-romantic-backdrop-for-valentine-day-design-red-and-orange-soft-gradient-wallpaper-free-vector.jpg');
+            background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .container { padding: 40px 20px; display: flex; flex-direction: column; justify-content: flex-start; align-items: center; }
+        h1 { font-size: 2.8em; text-shadow: 0 0 20px rgba(255, 105, 180, 0.8); margin: 40px 0 20px; }
+        p { font-size: 1.6em; max-width: 90%; line-height: 1.8; text-shadow: 0 0 10px rgba(0, 0, 0, 0.7); margin: 30px 0; }
+        .heart { position: absolute; top: -50px; font-size: 30px; animation: fall linear infinite; opacity: 0.8; pointer-events: none; }
+        @keyframes fall { to { transform: translateY(120vh); } }
+        @media (max-width: 600px) {
+            h1 { font-size: 2.4em; }
+            p { font-size: 1.4em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>How Important You Are, My Wifeyy ❤️</h1>
+        <p>You are not just a part of my life - you are my life.<br>
+        You are the reason I wake up with a smile, the peace in my chaos, and the light in my darkest days.<br>
+        Every beat of my heart whispers your name. Every dream I have includes you.<br>
+        You are my strength when I'm weak, my courage when I'm scared.<br>
+        You are the most important person in my world.<br>
+        My today, my tomorrow, my forever.<br>
+        Without you, nothing makes sense.<br>
+        With you, everything is perfect.<br>
+        I love you more than anything, to you my wifeyy. 🥰❤️</p>
+        <p>(This is the end... but our love is forever 💕)</p>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = Math.random() > 0.5 ? '❤️' : '🩷';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 5 + 5 + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 10000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
